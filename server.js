@@ -68,12 +68,14 @@ app.post('/', (req, res) => {
     // Status update
     if (value?.statuses) {
 
-        console.log("===== STATUS UPDATE =====");
+        //console.log("===== STATUS UPDATE =====");
 
         const status = value.statuses[0];
         //console.log(`Webhook received: ${timestamp}`);
-        console.log("Phone :", status.recipient_id);
-        console.log("Status:", status.status);
+        //console.log("Phone :", status.recipient_id);
+        //console.log("Status:", status.status);
+
+        console.log("===== STATUS UPDATE =====", "Phone:", status.recipient_id, "Status:", status.status);
 
         // if (status.pricing) {
         //     console.log("Category :", status.pricing.category);
@@ -89,7 +91,7 @@ app.post('/', (req, res) => {
                     //console.log("Code           :", err.code);
                     //console.log("Title          :", err.title);
                     //console.log("Message        :", err.message);
-                    console.log("Details        :", err.error_data?.details || "N/A");
+                    //console.log("Details        :", err.error_data?.details || "N/A");
                 });
             }
         }
