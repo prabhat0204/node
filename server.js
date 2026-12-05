@@ -54,13 +54,14 @@ app.post('/', (req, res) => {
     // Incoming customer message
     if (value?.messages) {
 
-        console.log("===== CUSTOMER MESSAGE =====");
+        /*console.log("===== CUSTOMER MESSAGE =====");
 
         const msg = value.messages[0];
         console.log(`Webhook received: ${timestamp}`);
         console.log("Name :", value.contacts[0].profile?.name);
         console.log("Phone:", msg.from);
-        console.log("Message:", msg.text?.body);
+        console.log("Message:", msg.text?.body);*/
+        console.log("===== CUSTOMER MESSAGE =====", `Webhook received: ${timestamp}`, "Name:", value.contacts[0].profile?.name, "Phone:", msg.from, "Message:", msg.text?.body);
 
     }
 
