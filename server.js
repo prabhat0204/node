@@ -53,7 +53,7 @@ app.post('/', (req, res) => {
 
     // Incoming customer message
     if (value?.messages) {
-
+        const msg = value.messages[0];
         /*console.log("===== CUSTOMER MESSAGE =====");
 
         const msg = value.messages[0];
